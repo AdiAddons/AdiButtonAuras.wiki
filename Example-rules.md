@@ -1,4 +1,6 @@
-## Trinket flash: Pol's Blinded Eye
+
+
+### Trinket flash: Pol's Blinded Eye
 
 ```lua
 return Configure {
@@ -15,7 +17,7 @@ return Configure {
 }
 ```
 
-## Show flash on "Charge" when Rage is above 5
+### Show flash on "Charge" when Rage is above 5
 
 This rule works. It's useless but it works.
 
@@ -28,7 +30,7 @@ return ShowPower {
 }
 ```
 
-## Show flash "Templar's Verdict" when holy power is greater or equal to 3
+### Show flash on "Templar's Verdict" at 3 more holy powers
 
 ```lua
 return ShowPower {
