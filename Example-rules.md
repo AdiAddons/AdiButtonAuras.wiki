@@ -1,4 +1,4 @@
-Welcome to the AdiButtonAuras wiki!
+## Trinket flash: Pol's Blinded Eye
 
 ```lua
 return Configure {
