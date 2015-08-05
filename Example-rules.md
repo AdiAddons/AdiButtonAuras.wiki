@@ -27,6 +27,38 @@ return {
 }
 ```
 
+### Augment Runes:
+```lua
+return {
+	SelfBuffAliases {
+		{
+			"item:118630", -- Hyper Augment Rune
+			"item:128475", -- Empowered Augment Rune (Horde)
+			"item:128482", -- Empowered Augment Rune (Alliance)
+		},
+		175456, -- Hyper Augmentation
+	},
+
+	SelfBuffAliases {
+		{
+			"item:118631", -- Stout Augment Rune
+			"item:128475", -- Empowered Augment Rune (Horde)
+			"item:128482", -- Empowered Augment Rune (Alliance)
+		},
+		175439, -- Stout Augmentation
+	},
+
+	SelfBuffAliases {
+		{
+			"item:118632", -- Focus Augment Rune
+			"item:128475", -- Empowered Augment Rune (Horde)
+			"item:128482", -- Empowered Augment Rune (Alliance)
+		},
+		175457, -- Focus Augmentation
+	},
+}
+```
+
 ### Trinket flash: Pol's Blinded Eye
 
 ```lua
