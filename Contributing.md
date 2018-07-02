@@ -7,7 +7,9 @@ Git and Github
 Setting up dependencies
 -----------------------
 
-The easiest way is to use the Twich client to install AdiButtonAuras (ABA) first and then only fork what you need by hand. Make sure you select "Install Libraries Separately" and choose "Alpha" as the release type.
+~~The easiest way is to use the Twich client to install AdiButtonAuras (ABA) first and then only fork what you need by hand. Make sure you select "Install Libraries Separately" and choose "Alpha" as the release type.~~
+
+The "Install Libraries Separately" seems to be broken and does not install dependencies at all. You will have to install/clone all addons from the list below as separate addons.
 
 - [Ace3](https://www.wowace.com/projects/ace3) *
 - [LibArtifactData-1.0](https://github.com/Rainrider/LibArtifactData-1.0)
