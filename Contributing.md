@@ -14,7 +14,6 @@ The "Install Libraries Separately" seems to be broken and does not install depen
 - [Ace3](https://www.wowace.com/projects/ace3) *
 - [LibArtifactData-1.0](https://github.com/Rainrider/LibArtifactData-1.0)
 - [LibSpellbook-1.0](https://github.com/AdiAddons/LibSpellbook-1.0)
-- [LibDispellable-1.0](https://github.com/AdiAddons/LibDispellable-1.0)
 - [LibItemBuffs-1.0](https://github.com/AdiAddons/LibItemBuffs-1.0)
 - [LibPlayerSpells-1.0](https://github.com/AdiAddons/LibPlayerSpells-1.0)
 - [LibDualSpec-1.0](https://github.com/AdiAddons/LibDualSpec-1.0)
